@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Klimawandel Info</title>
     <style>
+        /* Grundlegendes Styling */
         body {
             font-family: Arial, sans-serif;
             margin: 0;
@@ -18,48 +19,53 @@
             text-align: center;
             padding: 20px;
         }
-        .intro {
-            max-width: 800px;
+        h2 {
+            color: #4CAF50;
+        }
+        .intro, .section {
+            max-width: 900px;
             margin: 20px auto;
             padding: 20px;
             background-color: white;
             border-radius: 8px;
-            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            box-shadow: 0 0 12px rgba(0,0,0,0.1);
         }
+
+        /* Buttons */
         .buttons {
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
-            gap: 20px;
+            gap: 15px;
             margin: 20px;
         }
         .button {
             background-color: #2196F3;
             color: white;
-            padding: 15px 30px;
+            padding: 12px 25px;
             text-decoration: none;
             border-radius: 5px;
-            font-size: 18px;
+            font-size: 16px;
             transition: background-color 0.3s;
+            cursor: pointer;
+            text-align: center;
         }
         .button:hover {
             background-color: #0b7dda;
         }
+
+        /* Sektionen */
         .section {
             display: none;
-            max-width: 800px;
-            margin: 20px auto;
-            padding: 20px;
-            background-color: white;
-            border-radius: 8px;
-            box-shadow: 0 0 10px rgba(0,0,0,0.1);
         }
         .active {
             display: block;
         }
+
+        /* Video-Container */
         .video-container {
             position: relative;
-            padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+            padding-bottom: 56.25%;
             height: 0;
             overflow: hidden;
             max-width: 100%;
@@ -73,19 +79,27 @@
             width: 100%;
             height: 100%;
         }
-        .quiz {
-            margin-top: 20px;
-        }
+
+        /* Quiz */
         .quiz-question {
-            margin-bottom: 20px;
+            margin-bottom: 15px;
         }
         .quiz-option {
             display: block;
-            margin: 10px 0;
+            margin: 5px 0;
         }
         #quiz-result {
-            margin-top: 20px;
+            margin-top: 15px;
             font-weight: bold;
+            color: #4CAF50;
+        }
+
+        /* Responsives Design */
+        @media (max-width: 600px) {
+            .button {
+                font-size: 14px;
+                padding: 10px 15px;
+            }
         }
     </style>
 </head>
@@ -100,58 +114,56 @@
     </div>
 
     <div class="buttons">
-        <a href="#ursachen" class="button" onclick="showSection('ursachen')">Ursachen des Klimawandels</a>
-        <a href="#verkehr" class="button" onclick="showSection('verkehr')">Auswirkung von Verkehr</a>
-        <a href="#industrie" class="button" onclick="showSection('industrie')">Auswirkung von Industrie & Energie</a>
-        <a href="#abholzung" class="button" onclick="showSection('abholzung')">Auswirkung von Abholzung</a>
-        <a href="#loesungen" class="button" onclick="showSection('loesungen')">Lösungsansätze zu Hause</a>
-        <a href="#ueben" class="button" onclick="showSection('ueben')">Üben</a>
+        <button class="button" onclick="showSection('ursachen')">Ursachen</button>
+        <button class="button" onclick="showSection('verkehr')">Verkehr</button>
+        <button class="button" onclick="showSection('industrie')">Industrie & Energie</button>
+        <button class="button" onclick="showSection('abholzung')">Abholzung</button>
+        <button class="button" onclick="showSection('loesungen')">Lösungen</button>
+        <button class="button" onclick="showSection('ueben')">Üben</button>
     </div>
 
     <div id="ursachen" class="section">
         <h2>Ursachen des Klimawandels</h2>
         <div class="video-container">
-            <!-- Platzhalter für YouTube-Video: Ersetze mit echtem Embed-Link -->
-            <iframe src="https://www.youtube.com/embed/placeholder-video-id" frameborder="0" allowfullscreen></iframe>
+            <iframe src="https://www.youtube.com/embed/GZ9e-0TkZlc" frameborder="0" allowfullscreen></iframe>
         </div>
         <p>Die Hauptursachen des Klimawandels sind der Ausstoß von Treibhausgasen wie CO2, Methan und Lachgas durch menschliche Aktivitäten. Dazu gehören die Verbrennung fossiler Brennstoffe für Energie, Verkehr und Industrie, sowie Landnutzungsänderungen wie Abholzung.</p>
-        <!-- Füge Grafiken/Diagramme hinzu, z.B. <img src="diagramm.png" alt="Diagramm"> -->
     </div>
 
     <div id="verkehr" class="section">
         <h2>Auswirkung von Verkehr</h2>
         <div class="video-container">
-            <iframe src="https://www.youtube.com/embed/placeholder-video-id" frameborder="0" allowfullscreen></iframe>
+            <iframe src="https://www.youtube.com/embed/QmTm8Hh2j6c" frameborder="0" allowfullscreen></iframe>
         </div>
-        <p>Der Verkehr trägt erheblich zum Klimawandel bei, da Autos, Flugzeuge und Schiffe fossile Brennstoffe verbrennen und CO2 emittieren. Dies führt zu Luftverschmutzung und Erwärmung. Lösungen umfassen Elektrofahrzeuge und öffentlichen Nahverkehr.</p>
+        <p>Verkehr trägt erheblich zum Klimawandel bei, da Autos, Flugzeuge und Schiffe fossile Brennstoffe verbrennen. Lösungen umfassen Elektrofahrzeuge, Fahrradfahren und öffentlichen Nahverkehr.</p>
     </div>
 
     <div id="industrie" class="section">
-        <h2>Auswirkung von Industrie & Energie</h2>
+        <h2>Industrie & Energie</h2>
         <div class="video-container">
-            <iframe src="https://www.youtube.com/embed/placeholder-video-id" frameborder="0" allowfullscreen></iframe>
+            <iframe src="https://www.youtube.com/embed/1-a9lROb3dI" frameborder="0" allowfullscreen></iframe>
         </div>
-        <p>Industrie und Energieerzeugung sind große Emittenten von Treibhausgasen durch Kohle- und Gasverbrennung. Dies verursacht Erderwärmung und Säure regen. Übergang zu erneuerbaren Energien wie Solar und Wind ist essenziell.</p>
+        <p>Industrie und Energieerzeugung verursachen große Mengen Treibhausgase. Übergang zu erneuerbaren Energien wie Solar und Wind ist essenziell.</p>
     </div>
 
     <div id="abholzung" class="section">
         <h2>Auswirkung von Abholzung</h2>
         <div class="video-container">
-            <iframe src="https://www.youtube.com/embed/placeholder-video-id" frameborder="0" allowfullscreen></iframe>
+            <iframe src="https://www.youtube.com/embed/4sUhe5q0k4o" frameborder="0" allowfullscreen></iframe>
         </div>
-        <p>Abholzung reduziert die CO2-Aufnahmekapazität der Wälder und setzt gespeichertes CO2 frei. Dies beschleunigt den Klimawandel und zerstört Biodiversität. Aufforstung und nachhaltige Forstwirtschaft sind Schlüsselmaßnahmen.</p>
+        <p>Abholzung reduziert die CO2-Aufnahmekapazität der Wälder und zerstört Biodiversität. Aufforstung ist eine wichtige Maßnahme.</p>
     </div>
 
     <div id="loesungen" class="section">
-        <h2>Lösungsansätze, die jeder zuhause umsetzen kann</h2>
+        <h2>Lösungsansätze zuhause</h2>
         <div class="video-container">
-            <iframe src="https://www.youtube.com/embed/placeholder-video-id" frameborder="0" allowfullscreen></iframe>
+            <iframe src="https://www.youtube.com/embed/vtJ3h6ivY0I" frameborder="0" allowfullscreen></iframe>
         </div>
-        <p>Jeder kann beitragen: Energie sparen, recyceln, weniger Fleisch essen, Fahrrad fahren statt Auto. Kleine Änderungen summieren sich zu großen Auswirkungen.</p>
+        <p>Energie sparen, recyceln, weniger Fleisch essen, Fahrrad fahren statt Auto. Kleine Schritte helfen dem Klima.</p>
     </div>
 
     <div id="ueben" class="section">
-        <h2>Üben - Teste dein Wissen</h2>
+        <h2>Quiz</h2>
         <div class="quiz">
             <div class="quiz-question">
                 <p>Frage 1: Was ist die Hauptursache des Klimawandels?</p>
@@ -165,30 +177,30 @@
                 <label class="quiz-option"><input type="radio" name="q2" value="b"> CO2</label>
                 <label class="quiz-option"><input type="radio" name="q2" value="c"> Stickstoff</label>
             </div>
-            <!-- Füge mehr Fragen hinzu -->
-            <button onclick="checkQuiz()">Quiz auswerten</button>
+            <button class="button" onclick="checkQuiz()">Quiz auswerten</button>
             <div id="quiz-result"></div>
         </div>
     </div>
 
     <script>
+        // Zeigt die gewählte Sektion und versteckt andere
         function showSection(id) {
-            document.querySelectorAll('.section').forEach(section => {
-                section.classList.remove('active');
-            });
+            document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
             document.getElementById(id).classList.add('active');
-            window.scrollTo(0, 0); // Optional: Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
+        // Quiz-Auswertung
         function checkQuiz() {
             let score = 0;
-            const q1 = document.querySelector('input[name="q1"]:checked');
-            if (q1 && q1.value === 'b') score++;
-            const q2 = document.querySelector('input[name="q2"]:checked');
-            if (q2 && q2.value === 'b') score++;
-            // Füge Logik für mehr Fragen hinzu
+            const answers = { q1: 'b', q2: 'b' };
+            for (let q in answers) {
+                const selected = document.querySelector(`input[name="${q}"]:checked`);
+                if (selected && selected.value === answers[q]) score++;
+            }
+            const total = Object.keys(answers).length;
             const result = document.getElementById('quiz-result');
-            result.innerHTML = `Du hast ${score} von 2 Fragen richtig beantwortet. ${score === 2 ? 'Super gemacht!' : 'Versuch es nochmal!'}`;
+            result.textContent = `Du hast ${score} von ${total} Fragen richtig beantwortet. ${score === total ? 'Super gemacht!' : 'Versuche es noch einmal!'}`;
         }
     </script>
 </body>
